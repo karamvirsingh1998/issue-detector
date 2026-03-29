@@ -132,3 +132,4 @@ curl -s http://localhost:8080/analyze   -H 'Content-Type: application/json'   -d
 ```bash
 curl -s 'http://localhost:8080/analyze?force_llm=true'   -H 'Content-Type: application/json'   -d '{"requirement":"Feature request: add dark mode"}' | jq
 ```
+# issue-detector
